@@ -182,6 +182,30 @@ module WorkCalendar
       12 => {
         holidays: [31]
       }
+    },
+    2027 => {
+      1 => {
+        holidays: [1, 4, 5, 6, 7, 8]
+      },
+      2 => {
+        workdays: [20],
+        holidays: [22, 23]
+      },
+      3 => {
+        holidays: [8]
+      },
+      5 => {
+        holidays: [3, 10]
+      },
+      6 => {
+        holidays: [14]
+      },
+      11 => {
+        holidays: [4, 5]
+      },
+      12 => {
+        holidays: [31]
+      }
     }
   }.freeze
 
